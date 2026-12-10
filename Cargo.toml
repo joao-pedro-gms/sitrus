@@ -17,7 +17,7 @@ repository = "https://github.com/joao-pedro-gms/sitrus"
 # (e compiladas de verdade pelo `cargo build --workspace`).
 [workspace.dependencies]
 # UI: egui/eframe puro em Rust — sem GTK/webkit/wry (requisito do ambiente).
-eframe = "0.37.0"
+eframe = "0.38.0"
 egui = "0.37.0"
 
 # Serialização e utilidades de URL/arquivos locais.

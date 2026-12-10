@@ -18,7 +18,7 @@ repository = "https://github.com/joao-pedro-gms/sitrus"
 [workspace.dependencies]
 # UI: egui/eframe puro em Rust — sem GTK/webkit/wry (requisito do ambiente).
 eframe = "0.37.0"
-egui = "0.37.0"
+egui = "0.38.0"
 
 # Serialização e utilidades de URL/arquivos locais.
 serde = { version = "1.0.229", features = ["derive"] }
